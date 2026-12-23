@@ -139,10 +139,10 @@
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/gb-tk-business.apk.b64"
  },
  "grau": {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "sha256": "9ad234aeb5751bf1ec219acb365d077579e982eea8c6b9c12bdd77d2261d6ec8",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "sha256": "92180beaf33026518d16ce98a3287120ff2500d3a02c89afc401d3bba90afb6f",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/grau-tk.apk.b64",
-  "notes": "Grau TK 1.1: bairro com campo de pipa, bonecos arredondados, montar e empinar pipa, relo, lojinha com interior, carro vermelho com nitro."
+  "notes": "Grau TK 1.2: personagem novo modelado (rosto, cabelo, maos com dedos, animacao de andar/correr) e NPCs no mesmo padrao, com sombra. Resto do jogo igual."
  }
 }
