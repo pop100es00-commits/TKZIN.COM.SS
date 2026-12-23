@@ -139,10 +139,10 @@
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/gb-tk-business.apk.b64"
  },
  "grau": {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "sha256": "92180beaf33026518d16ce98a3287120ff2500d3a02c89afc401d3bba90afb6f",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "sha256": "e0596c0338035ae1396ce8297bb55be87983c14e9694f2a6be2626de226d7a31",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/grau-tk.apk.b64",
-  "notes": "Grau TK 1.2: personagem novo modelado (rosto, cabelo, maos com dedos, animacao de andar/correr) e NPCs no mesmo padrao, com sombra. Resto do jogo igual."
+  "notes": "Grau TK 1.3: qualidade grafica 720p/1080p/4K interno com MSAA, visual mais realista (luz do sol, sombras, texturas de grama/asfalto/tijolo, ceu em gradiente e nuvens melhores). Resto do jogo igual."
  }
 }
