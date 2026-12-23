@@ -137,5 +137,12 @@
   "versionCode": 7,
   "sha256": "674fd55ecd4fd09cc1ec7245c5a266998fd79102cfb0c8ad76ebc5eefd77d884",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/gb-tk-business.apk.b64"
+ },
+ "trava": {
+  "versionCode": 1,
+  "versionName": "1.0",
+  "sha256": "248ff375213a04411f17cb567d8f3f47b82247b4b3088e3d47ba221ad738b88a",
+  "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/trava-tk.apk.b64",
+  "notes": "Trava TK 1.0: mensagem offline de brincadeira, trava só dentro do app e destrava sozinho."
  }
 }
