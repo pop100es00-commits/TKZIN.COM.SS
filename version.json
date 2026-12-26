@@ -174,11 +174,11 @@
   "notes": "Grupo IA TK 1.0: grupo so de IA com Ayla, Gemina e Canvinha, personagens simulados rodando no aparelho. Conversa fica so no teu celular."
  },
  "bolinha": {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "sha256": "86c17a1ebe3be48113025863dcf461c54dada9e947b8ad7e3eb3aefbfdec0ec8",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "sha256": "6777c9684210e9553179e1095a17e375c9da0f2fbbbc5d1e03ef8004f8131f88",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-bolinha.apk.b64",
-  "notes": "TK Bolinha 1.8: mod menu novo bonito verde neon e azul, com a foto no botao flutuante em circulo com borda neon, botoes em grade com ligado/desligado bem visivel, rolagem e botao de minimizar que recolhe sem desligar as opcoes de treino."
+  "notes": "TK Bolinha 1.9: mod menu novo bonito verde neon e azul com a foto no botao flutuante em circulo com borda neon, botoes em grade e minimizar que recolhe sem desligar o treino. Tela cheia sem barra de notificacao, gira para os dois lados deitado e menu inicial cabendo inteiro com JOGAR grande e visivel."
  },
  "furia": {
   "versionCode": 1,
