@@ -179,5 +179,12 @@
   "sha256": "db3e22dfc2dd421f2cb536d74f753f8fa8955a10c356d6574aa0921298963ff5",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-bolinha.apk.b64",
   "notes": "TK Bolinha 1.6: mapa bem maior (12000) e camera afasta mais quando fica gigante. Tema escuro (da pra trocar pra claro no menu). Menu inicial novo com nome aleatorio e 10 skins pra escolher e equipar. Robos com nomes aleatorios a cada partida."
+ },
+ "furia": {
+  "versionCode": 1,
+  "versionName": "1.0",
+  "sha256": "9a311127f4c0aeb7e7872a694cc5b2bce6e5f9e3e0149f58a4709ae1df6d4863",
+  "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/furia-tk.apk.b64",
+  "notes": "Furia TK 1.0: jogo de acao 3D low-poly estilo PS2. Arena de templo, 3 ondas de inimigos e o Bruto de Guerra no fim. Joystick, ataque leve/forte, esquiva e especial de furia. Offline, sem anuncio."
  }
 }
