@@ -174,10 +174,10 @@
   "notes": "Grupo IA TK 1.0: grupo so de IA com Ayla, Gemina e Canvinha, personagens simulados rodando no aparelho. Conversa fica so no teu celular."
  },
  "bolinha": {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "sha256": "baba2d35748253cfacb9a6150f220ece84b3d35d9eb992bea09bb85ee104deb8",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "sha256": "db3e22dfc2dd421f2cb536d74f753f8fa8955a10c356d6574aa0921298963ff5",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-bolinha.apk.b64",
-  "notes": "TK Bolinha 1.5: muito mais bolinha pra comer (800) e cada uma da 3 de massa. Algas verdes pra se esconder e explodir o grande. Botao MOD flutuante de treino: +massa, velocidade, invencivel, crescer 2x a 8x, stop kill congela os robos, encher arena e limpar robos (recorde de treino nao vale). Atualizacao automatica: baixa sozinho, tu so toca em instalar."
+  "notes": "TK Bolinha 1.6: mapa bem maior (12000) e camera afasta mais quando fica gigante. Tema escuro (da pra trocar pra claro no menu). Menu inicial novo com nome aleatorio e 10 skins pra escolher e equipar. Robos com nomes aleatorios a cada partida."
  }
 }
