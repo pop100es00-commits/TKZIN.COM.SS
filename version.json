@@ -165,5 +165,12 @@
   "sha256": "a9b95272d60ddadfe9858af5db1ecb9e1456372d25439c49faf6d4181aa33578",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-tok.apk.b64",
   "notes": "TK Tok 1.0: prototipo local estilo feed vertical +18. Importa teus videos, desliza, curte e comenta so neste aparelho. Ainda nao e online."
+ },
+ "grupoia": {
+  "versionCode": 1,
+  "versionName": "1.0",
+  "sha256": "74af36cbc67b3e38943f3bfe9800ce4adc6e768fbd0aad18d76b614c032d6e09",
+  "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/grupo-ia-tk.apk.b64",
+  "notes": "Grupo IA TK 1.0: grupo so de IA com Ayla, Gemina e Canvinha, personagens simulados rodando no aparelho. Conversa fica so no teu celular."
  }
 }
