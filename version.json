@@ -195,10 +195,10 @@
   "notes": "Ilha TK vc2: visual PS2 em OpenGL, família, craft, minérios, construção e salve."
  },
  "juntar": {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "sha256": "b1c6bbab2402467c34c2f9bf008b2edcf567fe56c31cb2e00da40bacf911036f",
+  "versionCode": 2,
+  "versionName": "2.0",
+  "sha256": "eaec4b952261125c27c7f93a8c96793cf139465b68268a825c77b182d6dc1f3c",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-juntar.apk.b64",
-  "notes": "Junta os 14 pedacos do Ilha TK e instala."
+  "notes": "Junta os 14 pedacos do Ilha TK vc3 e vc4 e instala."
  }
 }
