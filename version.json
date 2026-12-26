@@ -174,10 +174,10 @@
   "notes": "Grupo IA TK 1.0: grupo so de IA com Ayla, Gemina e Canvinha, personagens simulados rodando no aparelho. Conversa fica so no teu celular."
  },
  "bolinha": {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "sha256": "10c4e8e1bd6a13007eff919f0f0813ca58f3fdbbc166e5ae0a70a1f4ef0b8476",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "sha256": "bbfcc2672ae6caa7f1d860f4be6caf7e2507cb52c9001c0aa02db5b055d503ea",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-bolinha.apk.b64",
-  "notes": "TK Bolinha 1.0: jogo da bolinha que come e cresce, offline contra robos, com joystick, dividir e soltar massa. Nao e o Agar.io oficial."
+  "notes": "TK Bolinha 1.1: muito mais bolinha pra comer (800) e cada uma da 3 de massa. Algas verdes pra se esconder e explodir o grande. Atualizacao automatica: baixa sozinho, tu so toca em instalar."
  }
 }
