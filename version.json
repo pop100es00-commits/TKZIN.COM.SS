@@ -158,5 +158,12 @@
   "sha256": "ec53d2da46fe538909c9b6620585d617bad8cc49171e0d532105f704856d69d9",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-senha.apk.b64",
   "notes": "TK Senha 1.0: testa/recupera a senha de um arquivo teu (.7z ou .zip) 100% local, a partir das tuas pistas. Nada sai do celular."
+ },
+ "tok": {
+  "versionCode": 1,
+  "versionName": "1.0",
+  "sha256": "a9b95272d60ddadfe9858af5db1ecb9e1456372d25439c49faf6d4181aa33578",
+  "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-tok.apk.b64",
+  "notes": "TK Tok 1.0: prototipo local estilo feed vertical +18. Importa teus videos, desliza, curte e comenta so neste aparelho. Ainda nao e online."
  }
 }
