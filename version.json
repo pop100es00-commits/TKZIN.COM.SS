@@ -202,10 +202,10 @@
   "notes": "Atualiza o Ilha TK pra vc7 (mar azul sem xadrez, praia sem faixa) sem baixar os 14 pedacos de novo."
  },
  "zapiphone": {
-  "versionCode": 14,
-  "versionName": "14.0",
-  "sha256": "2a3da1a0a74e4aace4b7a6143505809dced3b6afac914b8a04c5fb4ac452c42d",
+  "versionCode": 15,
+  "versionName": "15.0",
+  "sha256": "5d95f830f73ae8ef16e1770648432423de6e2b0cc5baaa6a2150beb81e9a9c59",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-zap-iphone.apk.b64",
-  "notes": "TK Zap iPhone vc14: mensagens arrumadas (recebimento na hora, lista com previa/hora, tick entregue cinza e lida azul, sem duplicar/sumir, ordem certa, reenviar tocando), vCard .vcf/.vcard como documento vira cartao de contato, parser com quoted-printable/base64/acentos, arquivo sem contato avisa sem travar."
+  "notes": "Tele Business vc15: nome novo (pacote mesmo, atualiza por cima), mensagens arrumadas (na hora, lista com previa/hora, tick entregue cinza/lida azul, sem duplicar/sumir), vCard .vcf/.vcard vira cartao, sem exemplos na lista e fundo uniforme preto/branco, localizacao com mapa e tempo real, catalogo com foto/preco/descricao ate 65.659 caracteres."
  }
 }
