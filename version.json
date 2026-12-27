@@ -195,11 +195,11 @@
   "notes": "Ilha TK vc2: visual PS2 em OpenGL, família, craft, minérios, construção e salve."
  },
  "juntar": {
-  "versionCode": 6,
-  "versionName": "6.0",
-  "sha256": "7f16316ba9a40cfa8b7a7634f77aa1b942eba02a1da9a7a417a16235558a568d",
+  "versionCode": 7,
+  "versionName": "7.0",
+  "sha256": "7df9e87b5ddf812a64576bd889fef0bfaa99d7d87cfcc30ffac40c2637daf6a7",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-juntar.apk.b64",
-  "notes": "Atualiza o Ilha TK pra vc6 (corrige tela so azul) sem baixar os 14 pedacos de novo."
+  "notes": "Atualiza o Ilha TK pra vc7 (mar azul sem xadrez, praia sem faixa) sem baixar os 14 pedacos de novo."
  },
  "zapiphone": {
   "versionCode": 1,
