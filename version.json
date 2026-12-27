@@ -202,10 +202,10 @@
   "notes": "Atualiza o Ilha TK pra vc7 (mar azul sem xadrez, praia sem faixa) sem baixar os 14 pedacos de novo."
  },
  "zapiphone": {
-  "versionCode": 9,
-  "versionName": "9.0",
-  "sha256": "da59d05352eac0a1c8591c361511cc9d119b2cc3f3f02d717c773da520f3a3b6",
+  "versionCode": 10,
+  "versionName": "10.0",
+  "sha256": "b998c31728e6bd76e82a0e295b787492941f2014af440553a267c147ead96351",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-zap-iphone.apk.b64",
-  "notes": "TK Zap iPhone vc9: menu ao segurar na mensagem com reacoes, Favoritar, Responder citando, Encaminhar, Copiar, Editar, Dados, Apagar e Mais, sincronizando pelo Firebase. Lista com selecao de varias conversas, fixar no topo com alfinete, apagar com confirmacao, arquivar e silenciar. Barra de baixo estilo iPhone com Conversas azul, icones de cima no tamanho certo, voltar sem tampar titulo e QR desenhado certo."
+  "notes": "TK Zap iPhone vc10: menu ao segurar na mensagem com reacoes, Favoritar, Responder citando, Encaminhar, Copiar, Editar, Dados, Apagar e Mais, sincronizando pelo Firebase. Lista com selecao de varias conversas, fixar no topo com alfinete, apagar com confirmacao, arquivar e silenciar. Barra de baixo estilo iPhone com Conversas azul, icones de cima no tamanho certo, voltar sem tampar titulo e QR desenhado certo."
  }
 }
