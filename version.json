@@ -207,5 +207,12 @@
   "sha256": "7e1dde85328a5a6439f36cdd4f3e92a66db097a93ec235cfa7b91509703a9159",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-zap-iphone.apk.b64",
   "notes": "Tele Business vc20: tudo da vc19 (mensagem em 1-2s, sem duplicar, Mod menu Premium com atraso ao enviar) + codigo de ativacao do Premium pra digitar no app e liberar o mod menu em aparelho de teste (Configuracoes > Ativar Premium ou botao MOD). Selo Premium no perfil."
+ },
+ "telebusiness2": {
+  "versionCode": 1,
+  "versionName": "1.0",
+  "sha256": "ddc59948055ff34a520a260234a8a517e3e7354f8be2f2d4c19ee87b61ebb9ef",
+  "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tele-business-2.apk.b64",
+  "notes": "Tele Business 2 vc1: secundario que instala junto com o Tele Business, mesmo Firebase e conversa pelo codigo, sem mod menu, sem Premium e sem atraso ao enviar."
  }
 }
