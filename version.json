@@ -202,10 +202,10 @@
   "notes": "Atualiza o Ilha TK pra vc7 (mar azul sem xadrez, praia sem faixa) sem baixar os 14 pedacos de novo."
  },
  "zapiphone": {
-  "versionCode": 16,
-  "versionName": "16.0",
-  "sha256": "dcbe2223e7aaf595bcc4eb748c9b0a29295b507471cbef93f34a67b09937d472",
+  "versionCode": 17,
+  "versionName": "17.0",
+  "sha256": "dc7362429cf63bd2469f29dde45af056509b161a8919e84cd6668fd701d00615",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-zap-iphone.apk.b64",
-  "notes": "Tele Business vc16: compartilhar catalogo igual Business (link telebusiness://catalogo/CODIGO e codigo, abre itens com foto/preco/descricao), enviar catalogo inteiro na conversa como cartao que abre os itens, compartilhar item, ver catalogo do contato no perfil/menu da conversa, descricao do item sem limite de caracteres (contador mantido; descricao gigante vai em partes no Firebase)."
+  "notes": "Tele Business vc17: mensagem nao aparecia porque o cartao de catalogo trazia nome de item gigante (200 mil caracteres), cada busca baixava ~594KB e a resposta era descartada pelo poll. Agora poll espera a resposta, previa do catalogo cortada no cartao (completo abre pelo codigo), enviar catalogo/item manda previa leve. Link https com previa igual zap: titulo/descricao/imagem, link azul clicavel embaixo, toca abre no navegador."
  }
 }
