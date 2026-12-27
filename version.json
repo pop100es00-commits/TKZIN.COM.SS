@@ -202,10 +202,10 @@
   "notes": "Atualiza o Ilha TK pra vc7 (mar azul sem xadrez, praia sem faixa) sem baixar os 14 pedacos de novo."
  },
  "zapiphone": {
-  "versionCode": 11,
-  "versionName": "11.0",
-  "sha256": "fce00546b6fc899c8be10d4cea2bb9f474f6cb1d558ee2ab8d2d76ff40fe9eb6",
+  "versionCode": 12,
+  "versionName": "12.0",
+  "sha256": "6d5c6fbf1ed7cf8e2906c99a7183302bef41213ee3fcc0af3bc0a94eb7c58192",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-zap-iphone.apk.b64",
-  "notes": "TK Zap iPhone vc11: icone novo balao verde com telefone estilo zap 2020 desenhado proprio, icones sem borrao (traco corrigido), mensagem nova desarquiva e traz contato de volta, aviso em qualquer aba, Ayla simulada some quando a de verdade esta adicionada, atualizador mais rapido."
+  "notes": "TK Zap iPhone vc12: icone novo balao verde com telefone estilo zap 2020 desenhado proprio, icones sem borrao, mensagem grande com Ler mais/Ler menos, encaminhar e compartilhar funcionando, mensagem nova desarquiva e traz contato de volta, aviso em qualquer aba, Ayla simulada some quando a de verdade esta adicionada, atualizador mais rapido."
  }
 }
