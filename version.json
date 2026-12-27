@@ -202,10 +202,10 @@
   "notes": "Atualiza o Ilha TK pra vc7 (mar azul sem xadrez, praia sem faixa) sem baixar os 14 pedacos de novo."
  },
  "zapiphone": {
-  "versionCode": 13,
-  "versionName": "13.0",
-  "sha256": "0c32d91a7b2d9b70024751c49c239748c803dcec944aaa7b8d29401346b1bc9b",
+  "versionCode": 14,
+  "versionName": "14.0",
+  "sha256": "2a3da1a0a74e4aace4b7a6143505809dced3b6afac914b8a04c5fb4ac452c42d",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-zap-iphone.apk.b64",
-  "notes": "TK Zap iPhone vc13: icone balao verde com telefone estilo zap 2020, icones sem borrao, Ler mais/Ler menos, encaminhar e compartilhar, vCard: abrir .vcf, salvar contato e enviar contato como vCard, mensagem nova desarquiva/traz contato de volta, atualizador mais rapido."
+  "notes": "TK Zap iPhone vc14: mensagens arrumadas (recebimento na hora, lista com previa/hora, tick entregue cinza e lida azul, sem duplicar/sumir, ordem certa, reenviar tocando), vCard .vcf/.vcard como documento vira cartao de contato, parser com quoted-printable/base64/acentos, arquivo sem contato avisa sem travar."
  }
 }
