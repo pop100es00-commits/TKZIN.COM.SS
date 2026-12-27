@@ -202,10 +202,10 @@
   "notes": "Atualiza o Ilha TK pra vc7 (mar azul sem xadrez, praia sem faixa) sem baixar os 14 pedacos de novo."
  },
  "zapiphone": {
-  "versionCode": 15,
-  "versionName": "15.0",
-  "sha256": "5d95f830f73ae8ef16e1770648432423de6e2b0cc5baaa6a2150beb81e9a9c59",
+  "versionCode": 16,
+  "versionName": "16.0",
+  "sha256": "dcbe2223e7aaf595bcc4eb748c9b0a29295b507471cbef93f34a67b09937d472",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-zap-iphone.apk.b64",
-  "notes": "Tele Business vc15: nome novo (pacote mesmo, atualiza por cima), mensagens arrumadas (na hora, lista com previa/hora, tick entregue cinza/lida azul, sem duplicar/sumir), vCard .vcf/.vcard vira cartao, sem exemplos na lista e fundo uniforme preto/branco, localizacao com mapa e tempo real, catalogo com foto/preco/descricao ate 65.659 caracteres."
+  "notes": "Tele Business vc16: compartilhar catalogo igual Business (link telebusiness://catalogo/CODIGO e codigo, abre itens com foto/preco/descricao), enviar catalogo inteiro na conversa como cartao que abre os itens, compartilhar item, ver catalogo do contato no perfil/menu da conversa, descricao do item sem limite de caracteres (contador mantido; descricao gigante vai em partes no Firebase)."
  }
 }
