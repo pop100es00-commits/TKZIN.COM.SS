@@ -202,10 +202,10 @@
   "notes": "Atualiza o Ilha TK pra vc7 (mar azul sem xadrez, praia sem faixa) sem baixar os 14 pedacos de novo."
  },
  "zapiphone": {
-  "versionCode": 10,
-  "versionName": "10.0",
-  "sha256": "b998c31728e6bd76e82a0e295b787492941f2014af440553a267c147ead96351",
+  "versionCode": 11,
+  "versionName": "11.0",
+  "sha256": "fce00546b6fc899c8be10d4cea2bb9f474f6cb1d558ee2ab8d2d76ff40fe9eb6",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-zap-iphone.apk.b64",
-  "notes": "TK Zap iPhone vc10: menu ao segurar na mensagem com reacoes, Favoritar, Responder citando, Encaminhar, Copiar, Editar, Dados, Apagar e Mais, sincronizando pelo Firebase. Lista com selecao de varias conversas, fixar no topo com alfinete, apagar com confirmacao, arquivar e silenciar. Barra de baixo estilo iPhone com Conversas azul, icones de cima no tamanho certo, voltar sem tampar titulo e QR desenhado certo."
+  "notes": "TK Zap iPhone vc11: icone novo balao verde com telefone estilo zap 2020 desenhado proprio, icones sem borrao (traco corrigido), mensagem nova desarquiva e traz contato de volta, aviso em qualquer aba, Ayla simulada some quando a de verdade esta adicionada, atualizador mais rapido."
  }
 }
