@@ -202,10 +202,10 @@
   "notes": "Atualiza o Ilha TK pra vc7 (mar azul sem xadrez, praia sem faixa) sem baixar os 14 pedacos de novo."
  },
  "zapiphone": {
-  "versionCode": 4,
-  "versionName": "4.0",
-  "sha256": "3f83ab83b187bcaae32fadaf6f1c731bbd001e6f258cbfa14aeb72e6bfbffac9",
+  "versionCode": 5,
+  "versionName": "5.0",
+  "sha256": "d62bd8f5d3588867b0de4a0f6f77569fc6c1c7d5ed575f9f384c9b3bea715f82",
   "url": "https://raw.githubusercontent.com/pop100es00-commits/TKZIN.COM.SS/main/tk-zap-iphone.apk.b64",
-  "notes": "TK Zap iPhone vc4: Configuracoes igual referencia (titulo grande, busca, cartao do perfil com QR, Avatar, favoritas, aparelhos, Conta, Privacidade, Conversas, Notificacoes, Pagamentos), barra com Comunidades, apagar segurando, voltar arrumado, introducao, atualizacao automatica e mensagem na hora."
+  "notes": "TK Zap iPhone vc5: Conversas estilo iPhone (Editar, titulo grande, Buscar, Listas de Transmissao/Novo Grupo), conversa balao verde claro fundo bege barra + camera microfone, segurar mensagem apagar pra todos/pra mim, silenciar, arquivar, limpar conversa, Configuracoes nova, introducao, atualizacao automatica e mensagem na hora."
  }
 }
